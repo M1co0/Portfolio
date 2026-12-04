@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ed">
+  <meta name="description" content="Mico Tamayo is a fourth-year Computer Science student at TUP Manila seeking software engineering internships in Metro Manila.">
+  <title>Mico Tamayo — Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#home" aria-label="Mico Tamayo, home">
+        <span class="wordmark-mark" aria-hidden="true">MT</span>
+        <span>Mico Tamayo</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#work">Selected work</a>
+        <a href="#background">Background</a>
+        <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero page-grid" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="availability-dot" aria-hidden="true"></span> Internship search · Metro Manila</p>
+        <h1 id="hero-title">Mico<br><span class="name-last">Tamayo.</span></h1>
+        <p class="hero-intro">Fourth-year Computer Science student at the Technological University of the Philippines Manila, interested in building useful software and data-driven tools.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside class="hero-aside" aria-label="Profile summary">
+        <div class="aside-topline">
+          <span>Profile / 2026</span>
+          <span class="aside-index">01—04</span>
+        </div>
+        <img class="profile-photo" src="mico%20photo.jpg" alt="Portrait of Mico Tamayo">
+        <div class="aside-caption">
+          <p>Computer Science<br>Student &amp; Builder</p>
+          <p class="aside-location">Antipolo City, Philippines<br>Open to Metro Manila</p>
+        </div>
+      </aside>
+      <div class="hero-bottomline" aria-hidden="true"><span>Software engineering</span><span>Data tools</span><span>Team projects</span></div>
+    </section>
+
+    <section class="content-section about-section" id="about" aria-labelledby="about-title">
+      <div class="section-label"><span>01</span><span>Profile</span></div>
+      <div class="section-content about-content">
+        <div>
+          <p class="eyebrow">A little about me</p>
+          <h2 id="about-title">Curious by nature.<br>Practical by design.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m a fourth-year Computer Science student at TUP Manila looking for a software engineering internship in Metro Manila. My projects have taken me from processing government price reports to thinking through how local teams can track real-world work.</p>
+          <p>I enjoy making complex workflows easier to understand, whether that means cleaning a dataset, planning a product flow, or helping build an interface with a clear purpose.</p>
+          <div class="quick-facts">
+            <div><span class="fact-label">Degree</span><span>B.S. Computer Science</span></div>
+            <div><span class="fact-label">Expected</span><span>2027</span></div>
+            <div><span class="fact-label">Based in</span><span>Antipolo City, Philippines</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section work-section" id="work" aria-labelledby="work-title">
+      <div class="section-label"><span>02</span><span>Selected work</span></div>
+      <div class="section-content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Projects &amp; contributions</p>
+            <h2 id="work-title">Work with a purpose.</h2>
+          </div>
+          <p class="section-note">A selection of individual and team projects from my Computer Science studies.</p>
+        </div>
+
+        <article class="project project-featured">
+          <div class="project-meta"><span>01 / Data engineering</span><span>Individual project</span></div>
+          <div class="project-main">
+            <div class="project-title-wrap">
+              <span class="project-glyph" aria-hidden="true">↳</span>
+              <h3>Commodity Price<br>ETL Pipeline</h3>
+            </div>
+            <div class="project-description">
+              <p>An end-to-end pipeline that turns Department of Agriculture daily price-report PDFs into clean, deduplicated data ready to explore.</p>
+              <p>I built a rule-based classifier using 12 features and five decision rules to sort rows across 14 commodity categories without machine learning, then added a Streamlit workflow for batch uploads, previews, CSV export, and Plotly trend charts. I also built a standalone Plotly dashboard with category filtering that exports to interactive HTML.</p>
+              <ul class="tag-list" aria-label="Technologies and methods">
+                <li>Python</li><li>Streamlit</li><li>pdfplumber</li><li>Pandas</li><li>Plotly</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-foot"><span>From source documents to an analyzable dataset</span><span aria-hidden="true">01</span></div>
+        </article>
+
+        <div class="project-pair">
+          <article class="project project-secondary">
+            <div class="project-meta"><span>02 / Civic technology</span><span>Team project</span></div>
+            <div class="project-secondary-body">
+              <span class="project-glyph" aria-hidden="true">⌁</span>
+              <h3>Barangay Tracking<br>and Reporting System</h3>
+              <p>Helped shape a web app concept for barangay staff to track and report tasks. I led project planning and implemented OCR detection to read a red-marked number from submitted tarpaulin photos and log task completion.</p>
+              <p class="contribution-note"><span>My contribution</span>Planning · OCR detection · Feature specification</p>
+            </div>
+            <div class="project-foot"><span>Geotagged equipment map specified for locations and due dates</span><span aria-hidden="true">02</span></div>
+          </article>
+
+          <article class="project project-secondary">
+            <div class="project-meta"><span>03 / Web application</span><span>Team project</span></div>
+            <div class="project-secondary-body">
+              <span class="project-glyph" aria-hidden="true">⌘</span>
+              <h3>Library Book<br>Borrowing System</h3>
+              <p>A campus web app concept for recording who borrowed each book, its return date, and its condition on return. I managed the project, defined the core concept and borrowing workflow, and helped build the front-end interface.</p>
+              <p class="contribution-note"><span>My contribution</span>Project management · Workflow · Front end</p>
+            </div>
+            <div class="project-foot"><span>Clear lending records for a campus library</span><span aria-hidden="true">03</span></div>
+          </article>
+        </div>
+
+        <article class="project project-featured project-chatbot">
+          <div class="project-meta"><span>04 / AI-enabled web app</span><span>Student-built prototype</span></div>
+          <div class="project-main">
+            <div class="project-title-wrap">
+              <span class="project-glyph" aria-hidden="true">✳</span>
+              <h3>DAZSMA School<br>Inquiry Chatbot</h3>
+            </div>
+            <div class="project-description">
+              <p>A conversational prototype that answers school-related questions using a curated set of DAZSMA information. The responsive chat UI calls a Vercel serverless endpoint, which sends requests to Groq while keeping the API key on the server.</p>
+              <p>User messages are inserted as text and AI Markdown is sanitized before display. This is an independent student project, not an official school service.</p>
+              <ul class="tag-list" aria-label="Technologies and methods">
+                <li>JavaScript</li><li>Vercel Functions</li><li>Groq API</li><li>DOMPurify</li>
+              </ul>
+            </div>
+          </div>
+          <div class="project-foot">
+            <span>School information chatbot prototype</span>
+            <a class="project-source" href="https://github.com/M1co0/DAZSMA_chatbot" target="_blank" rel="noopener noreferrer">Source on GitHub ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section skills-section" aria-labelledby="skills-title">
+      <div class="section-label"><span>03</span><span>Toolkit</span></div>
+      <div class="section-content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Tools &amp; strengths</p>
+            <h2 id="skills-title">What I work with.</h2>
+          </div>
+          <p class="section-note">A practical toolkit built through coursework, projects, and collaboration.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group"><span class="skill-number">01</span><h3>Programming</h3><p>Python · Java · SQL</p></div>
+          <div class="skill-group"><span class="skill-number">02</span><h3>Data &amp; libraries</h3><p>Pandas · NumPy · pdfplumber · Plotly · Dateutil</p></div>
+          <div class="skill-group"><span class="skill-number">03</span><h3>Applications</h3><p>Streamlit · OCR · Ollama</p></div>
+          <div class="skill-group"><span class="skill-number">04</span><h3>Databases &amp; tools</h3><p>MySQL · PostgreSQL · SQLite · Git · GitHub · VS Code</p></div>
+        </div>
+        <p class="skills-note"><strong>Concepts:</strong> ETL pipelines · Data cleaning · Data visualization · DSA · UI/UX design · Project management</p>
+      </div>
+    </section>
+
+    <section class="content-section background-section" id="background" aria-labelledby="background-title">
+      <div class="section-label"><span>04</span><span>Background</span></div>
+      <div class="section-content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Education &amp; learning</p>
+            <h2 id="background-title">Building a strong foundation.</h2>
+          </div>
+        </div>
+        <div class="background-grid">
+          <div class="education-block">
+            <span class="entry-kicker">Education</span>
+            <div class="education-entry">
+              <div><h3>Technological University of the Philippines Manila</h3><p>Bachelor of Science in Computer Science</p></div>
+              <span class="entry-date">Expected 2027</span>
+            </div>
+            <div class="education-entry experience-entry">
+              <div><h3>UI/UX Hawk-A-Thon: Designing the Future</h3><p>Ideation and business pitch</p></div>
+              <span class="entry-date">March 2025</span>
+            </div>
+          </div>
+          <div class="cert-block">
+            <span class="entry-kicker">Selected certifications</span>
+            <ul class="cert-list">
+              <li><span>Programming (Java) NC III</span><span>TESDA · 2023</span></li>
+              <li><span>Ethical Hacker, Cyber Threat Management, Introduction to Cybersecurity</span><span>Cisco NetAcad · 2025</span></li>
+              <li><span>Introduction to Modern AI</span><span>Cisco NetAcad · 2026</span></li>
+              <li><span>Python Essentials 2, Data Science Essentials with Python</span><span>Cisco NetAcad · 2026</span></li>
+              <li><span>AI Fundamentals: Language and Vision in AI</span><span>IBM SkillsBuild · 2026</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-topline"><span>Next chapter</span><span>Metro Manila · Philippines</span></div>
+      <div class="contact-main">
+        <div>
+          <p class="eyebrow">Open to internship opportunities</p>
+          <h2 id="contact-title">Let’s make<br>something useful.</h2>
+        </div>
+        <div class="contact-links">
+          <a class="contact-email" href="mailto:micotamayo.dev@gmail.com">micotamayo.dev@gmail.com <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/mico-tamayo-948977393/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/M1co0" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="resume.pdf" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <footer class="site-footer"><span>Mico Tamayo</span><span>Computer Science · TUP Manila · Class of 2027</span><a href="#home">Back to top ↑</a></footer>
+    </section>
+  </main>
+</body>
+</html>
