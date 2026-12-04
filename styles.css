@@ -942,16 +942,28 @@ h2 {
   }
 
   .hero-aside {
-    min-height: 280px;
+    display: grid;
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.15rem;
   }
 
   .profile-photo {
-    top: 40%;
-    width: 165px;
+    position: static;
+    width: clamp(132px, 42vw, 150px);
+    transform: none;
+    justify-self: center;
   }
 
   .aside-caption {
-    padding-top: 11rem;
+    display: grid;
+    gap: 0.25rem;
+    margin-top: 0;
+    padding-top: 0;
+  }
+
+  .aside-caption .aside-location {
+    text-align: left;
   }
 
   .hero-bottomline {
