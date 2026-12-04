@@ -547,6 +547,12 @@ h2 {
   white-space: nowrap;
 }
 
+.project-source-links {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.75rem;
+}
+
 .project-source:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -1018,6 +1024,11 @@ h2 {
 
   .project-secondary h3 br {
     display: none;
+  }
+
+  .project-secondary .project-foot {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .skills-grid {
