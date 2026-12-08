@@ -1014,6 +1014,10 @@ h2 {
     display: none;
   }
 
+  .project-spendwise .project-title-wrap h3 br {
+    display: block;
+  }
+
   .project-pair {
     grid-template-columns: 1fr;
   }
