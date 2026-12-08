@@ -450,6 +450,10 @@ h2 {
   background: var(--paper-deep);
 }
 
+.project-next {
+  margin-top: 1rem;
+}
+
 .project-chatbot {
   margin-top: 1rem;
 }
@@ -1027,6 +1031,11 @@ h2 {
   }
 
   .project-secondary .project-foot {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .project-foot-links {
     align-items: flex-start;
     flex-direction: column;
   }
